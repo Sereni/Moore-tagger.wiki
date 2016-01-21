@@ -1,3 +1,3 @@
 # Welcome to the Moore-tagger wiki!
 
-Here we develop a version of tagger by Moore on the Russian data!
+Here we repeat the process of developing the tagger by Moore!
