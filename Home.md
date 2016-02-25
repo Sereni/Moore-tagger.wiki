@@ -9,4 +9,4 @@
 
 О том, как мы обучали и что в итоге получилось (самое интересное!) - читайте [Машинное обучение](https://github.com/Sereni/Moore-tagger/wiki/%D0%9C%D0%B0%D1%88%D0%B8%D0%BD%D0%BD%D0%BE%D0%B5-%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5)
 
-О том, как работает получившийся у нас таггер, мы написали [здесь](https://github.com/Sereni/Moore-tagger/wiki/%D0%94%D0%B5%D0%BC%D0%BE)
+О том, как работает получившийся у нас таггер, мы написали в [Демо](https://github.com/Sereni/Moore-tagger/wiki/%D0%94%D0%B5%D0%BC%D0%BE)
